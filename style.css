@@ -24,10 +24,14 @@ body {
     color: brown;
     font-size: 14px;
 }
-.navca.hover{
+.nav a.hover{
     color: black;
 }
 .hero{
+    display: flex;
+    justify-content: space-between;
+}
+.right{
     display: flex;
     height: 94vh;
     flex-direction: column;
@@ -36,16 +40,26 @@ body {
     background-color: white;
     text-align: center;
 }
-.hero h1{
+.left{
+    display: flex;
+    height: 94vh;
+    width: 94vw;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    text-align: center;
+}
+.right h1{
     font-size: 36px;
     color: red;
     margin-bottom: 20px;
 }
-.hero p{
+.right p{
     font-size: 20px;
     color: chocolate;
 }
-.hero button{
+.right button{
     padding:10px 20px;
     border: none;
     cursor: pointer;
@@ -53,7 +67,7 @@ body {
     font-size: 20px;
     border-radius: 10px;
 }
-.hero button:hover{
+.right button:hover{
     background-color: yellow;
     color: blue;
     transform: scale(1.5);
