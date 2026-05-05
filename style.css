@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.header {
+    display: flex;/*all in single line*/
+    align-items: center;
+    justify-content: center;
+    background-color: gray;
+    padding: 15px 40px;
+    color: azure;
+    justify-content: space-between;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav{
+    display: flex;
+    gap: 20px;
+}
+.nav a{
+    text-decoration: none;
+    color: brown;
+    font-size: 14px;
+}
+.navca.hover{
+    color: black;
+}
+.hero{
+    display: flex;
+    height: 94vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    text-align: center;
+}
+.hero h1{
+    font-size: 36px;
+    color: red;
+    margin-bottom: 20px;
+}
+.hero p{
+    font-size: 20px;
+    color: chocolate;
+}
+.hero button{
+    padding:10px 20px;
+    border: none;
+    cursor: pointer;
+    background-color: lightblue;
+    font-size: 20px;
+    border-radius: 10px;
+}
+.hero button:hover{
+    background-color: yellow;
+    color: blue;
+    transform: scale(1.5);
+}
